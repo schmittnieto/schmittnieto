@@ -53,6 +53,7 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto starred michelderooij/Get-EventSession](https://github.com/michelderooij/Get-EventSession)
 - [schmittnieto starred EquiByteCZ/perfmon-next](https://github.com/EquiByteCZ/perfmon-next)
 - [schmittnieto starred jonasatgit/scriptrepo](https://github.com/jonasatgit/scriptrepo)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/530cce9fa4...0000000000)
