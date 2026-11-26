@@ -53,6 +53,7 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto starred alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 - [schmittnieto starred google/oss-fuzz](https://github.com/google/oss-fuzz)
 - [schmittnieto starred michelderooij/Get-EventSession](https://github.com/michelderooij/Get-EventSession)
 - [schmittnieto starred EquiByteCZ/perfmon-next](https://github.com/EquiByteCZ/perfmon-next)
