@@ -67,6 +67,5 @@
 - [schmittnieto starred rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 - [schmittnieto starred ishandutta2007/Awesome-Remote-Monitoring-n-Management](https://github.com/ishandutta2007/Awesome-Remote-Monitoring-n-Management)
 - [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/10)
-- [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/0000000000...2fb2c7caea)
 <!-- LATESTACTIVITYGITHUB:END -->
 
