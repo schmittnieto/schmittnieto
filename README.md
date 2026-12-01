@@ -53,6 +53,11 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto closed an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48)
+- [schmittnieto commented on an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48#issuecomment-7313123426)
+- [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/52)
+- [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/5f648809e2...02d801806b)
+- [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/47)
 - [schmittnieto opened a pull request in Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14)
 - [schmittnieto forked schmittnieto/Microsoft-Rebrand-Registry from loryanstrant/Microsoft-Rebrand-Registry](https://github.com/schmittnieto/Microsoft-Rebrand-Registry)
 - [schmittnieto opened an issue in Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/issues/13)
@@ -65,10 +70,6 @@
 - [schmittnieto starred jonasatgit/scriptrepo](https://github.com/jonasatgit/scriptrepo)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/530cce9fa4...0000000000)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/16)
-- [schmittnieto closed an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/14)
 - [schmittnieto commented on an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/14#issuecomment-6791282947)
-- [schmittnieto starred rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
-- [schmittnieto starred ishandutta2007/Awesome-Remote-Monitoring-n-Management](https://github.com/ishandutta2007/Awesome-Remote-Monitoring-n-Management)
-- [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/10)
 <!-- LATESTACTIVITYGITHUB:END -->
 
