@@ -62,7 +62,6 @@
 - [schmittnieto starred EquiByteCZ/perfmon-next](https://github.com/EquiByteCZ/perfmon-next)
 - [schmittnieto starred jonasatgit/scriptrepo](https://github.com/jonasatgit/scriptrepo)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/530cce9fa4...0000000000)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/483562270d...b41c676f18)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/16)
 - [schmittnieto closed an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/14)
 - [schmittnieto commented on an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/14#issuecomment-6791282947)
