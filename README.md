@@ -55,7 +55,11 @@
 <!-- LATESTACTIVITYGITHUB:START -->
 - [schmittnieto closed an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48)
 - [schmittnieto commented on an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48#issuecomment-7313123426)
+- [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-local/compare/aa1c07fc03...0000000000)
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/52)
+- [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-local/compare/0000000000...aa1c07fc03)
+- [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/2d7307eb86...d9551c7aab)
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/b41c676f18...d23a36172f)
 - [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/5f648809e2...02d801806b)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/47)
 - [schmittnieto opened a pull request in Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14)
@@ -66,10 +70,5 @@
 - [schmittnieto starred alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 - [schmittnieto starred google/oss-fuzz](https://github.com/google/oss-fuzz)
 - [schmittnieto starred michelderooij/Get-EventSession](https://github.com/michelderooij/Get-EventSession)
-- [schmittnieto starred EquiByteCZ/perfmon-next](https://github.com/EquiByteCZ/perfmon-next)
-- [schmittnieto starred jonasatgit/scriptrepo](https://github.com/jonasatgit/scriptrepo)
-- [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/530cce9fa4...0000000000)
-- [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/16)
-- [schmittnieto commented on an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/14#issuecomment-6791282947)
 <!-- LATESTACTIVITYGITHUB:END -->
 
