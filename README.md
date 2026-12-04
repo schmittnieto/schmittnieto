@@ -62,8 +62,7 @@
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/e6e261f6ec...628d7d32c6)
 - [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/5f648809e2...02d801806b)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/47)
-- [schmittnieto opened a pull request in Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14)
+- [schmittnieto contributed to loryanstrant/Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14)
 - [schmittnieto forked schmittnieto/Microsoft-Rebrand-Registry from loryanstrant/Microsoft-Rebrand-Registry](https://github.com/schmittnieto/Microsoft-Rebrand-Registry)
-- [schmittnieto opened an issue in Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/issues/13)
 <!-- LATESTACTIVITYGITHUB:END -->
 
