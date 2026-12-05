@@ -53,6 +53,8 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/20)
+- [schmittnieto contributed to schmittnieto/AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist/pull/1)
 - [schmittnieto closed an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48)
 - [schmittnieto commented on an issue in awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/issues/48#issuecomment-7313123426)
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/52)
@@ -61,8 +63,5 @@
 - [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-local/compare/0000000000...704ac73057)
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/e6e261f6ec...628d7d32c6)
 - [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/5f648809e2...02d801806b)
-- [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/47)
-- [schmittnieto contributed to loryanstrant/Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14)
-- [schmittnieto forked schmittnieto/Microsoft-Rebrand-Registry from loryanstrant/Microsoft-Rebrand-Registry](https://github.com/schmittnieto/Microsoft-Rebrand-Registry)
 <!-- LATESTACTIVITYGITHUB:END -->
 
