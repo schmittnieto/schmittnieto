@@ -14,6 +14,7 @@
 
 # 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Azure Local Checklist](https://schmitt-nieto.com/azurelocal-checklist/) - 04 Dec 2026
 - [Azure Local: Entra Joined AVD Session Hosts with PowerShell](https://schmitt-nieto.com/blog/azure-local-avd-entra-join/) - 21 Sep 2026
 - [Azure Local Troubleshooting: The Path From Error to Resolution](https://schmitt-nieto.com/blog/azure-local-troubleshooting/) - 04 Sep 2026
 - [How to Build Your Own Azure Local Lab: From Laptop to Dedicated Server](https://schmitt-nieto.com/blog/how-to-build-your-azure-local-lab/) - 07 Aug 2026
@@ -22,8 +23,7 @@
 - [Reflecting on 2025 and Goals for 2026](https://schmitt-nieto.com/blog/year-recap-2025/) - 30 Dec 2025
 - [Azure Local: How to Deploy LLMs on AKS](https://schmitt-nieto.com/blog/azure-local-llm/) - 29 Nov 2025
 - [Azure Local Deep Insights Workbook](https://schmitt-nieto.com/blog/azure-local-deep-insights-workbook/) - 30 Oct 2025
-- [Awesome Azure Local](https://schmitt-nieto.com/blog/awesome-azure-local/) - 08 Aug 2025
-- [Nerdio Scripted Actions: Windows Scripts](https://schmitt-nieto.com/blog/nerdio-scripted-actions-windows-scripts/) - 16 May 2025<!-- BLOG-POST-LIST:END -->
+- [Awesome Azure Local](https://schmitt-nieto.com/blog/awesome-azure-local/) - 08 Aug 2025<!-- BLOG-POST-LIST:END -->
 <!-- Credits to Blog Updates on readme to: https://github.com/gautamkrishnar/blog-post-workflow -->
 
 # 🎓 Certifications
