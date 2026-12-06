@@ -54,12 +54,11 @@
 
 <!-- LATESTACTIVITYGITHUB:START -->
 - [schmittnieto starred RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/a6ae1ddf5a...1e7f40da25)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/20)
-- [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...61afe81749)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/810e96beff...0000000000)
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/708d32b10a...a6ae1ddf5a)
+- [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...810e96beff)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist/pull/1)
 - [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/d9551c7aab...017beee749)
-- [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/5f648809e2...02d801806b)
 <!-- LATESTACTIVITYGITHUB:END -->
 
