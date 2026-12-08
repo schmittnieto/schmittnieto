@@ -53,6 +53,12 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/50)
+- [schmittnieto reopened an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/49)
+- [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/44)
+- [schmittnieto commented on an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/44#issuecomment-7514437235)
+- [schmittnieto contributed to schmittnieto/AzSHCI](https://github.com/schmittnieto/AzSHCI/pull/3)
+- [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/53)
 - [schmittnieto starred microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/895a9e3251...0000000000)
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/1e7f40da25...33c6ac0086)
@@ -60,8 +66,5 @@
 - [schmittnieto closed an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/17)
 - [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...895a9e3251)
 - [schmittnieto commented on an issue in AzSHCI](https://github.com/schmittnieto/AzSHCI/issues/2#issuecomment-7465283261)
-- [schmittnieto starred RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-- [schmittnieto contributed to schmittnieto/AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist/pull/1)
-- [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/d9551c7aab...017beee749)
 <!-- LATESTACTIVITYGITHUB:END -->
 
