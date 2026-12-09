@@ -53,7 +53,10 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/703a1c7bed...b23e96fed5)
 - [schmittnieto contributed to schmittnieto/AzSHCI](https://github.com/schmittnieto/AzSHCI/pull/5)
+- [schmittnieto created a branch](https://github.com/schmittnieto/AzSHCI/compare/0000000000...58625a8048)
+- [schmittnieto pushed AzSHCI](https://github.com/schmittnieto/AzSHCI/compare/1b6cce0956...70c8c57d4e)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/50)
 - [schmittnieto reopened an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/49)
 - [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/44)
@@ -61,10 +64,7 @@
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/53)
 - [schmittnieto starred microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 - [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/895a9e3251...0000000000)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/1e7f40da25...33c6ac0086)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/21)
 - [schmittnieto closed an issue in schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/issues/17)
-- [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...895a9e3251)
-- [schmittnieto commented on an issue in AzSHCI](https://github.com/schmittnieto/AzSHCI/issues/2#issuecomment-7465283261)
 <!-- LATESTACTIVITYGITHUB:END -->
 
