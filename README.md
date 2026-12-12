@@ -53,6 +53,8 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-local/compare/d5d389e3c0...0000000000)
+- [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/462efafd41...2fdc0b170b)
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/54)
 - [schmittnieto starred cjpais/Handy](https://github.com/cjpais/Handy)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/22)
@@ -60,12 +62,8 @@
 - [schmittnieto contributed to schmittnieto/AzSHCI](https://github.com/schmittnieto/AzSHCI/pull/5)
 - [schmittnieto created a branch](https://github.com/schmittnieto/AzSHCI/compare/0000000000...0af5f7b588)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/50)
-- [schmittnieto reopened an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/49)
-- [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/44)
 - [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/02d801806b...06bae618e4)
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/c6e074a693...fe64f9f521)
-- [schmittnieto deleted](https://github.com/schmittnieto/AzSHCI/compare/89d9569364...0000000000)
 - [schmittnieto pushed AzSHCI](https://github.com/schmittnieto/AzSHCI/compare/694a70a3f0...1b6cce0956)
-- [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/2d9f4d673c...462efafd41)
 <!-- LATESTACTIVITYGITHUB:END -->
 
