@@ -54,15 +54,14 @@
 
 <!-- LATESTACTIVITYGITHUB:START -->
 - [schmittnieto starred microsoft/hve-squad](https://github.com/microsoft/hve-squad)
+- [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/4104c861e3...0000000000)
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/708eca7135...3608680303)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/24)
-- [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/aa069fce96...72dd13d4ae)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/55)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/7db10d06d4...c5b9ab6550)
 - [schmittnieto closed an issue in awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/issues/51)
-- [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/0000000000...461504bf9e)
-- [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/86f68b55d2...0000000000)
+- [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/f77e8254af...aa069fce96)
+- [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...86f68b55d2)
+- [schmittnieto pushed AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/compare/f701c51469...b9adf12cbb)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/3)
-- [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/55)
-- [schmittnieto starred BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 <!-- LATESTACTIVITYGITHUB:END -->
 
