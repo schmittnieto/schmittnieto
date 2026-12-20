@@ -53,6 +53,7 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto starred the-shop/mitnc](https://github.com/the-shop/mitnc)
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/a935dde78c...50a0aae2e6)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/26)
 - [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...90d80372bd)
