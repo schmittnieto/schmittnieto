@@ -53,13 +53,14 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/f89d170cd6...e7b739a827)
+- [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/28)
+- [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/56)
+- [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/6)
 - [schmittnieto starred microsoft/Agensh](https://github.com/microsoft/Agensh)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/50a0aae2e6...e3f6584940)
-- [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/27)
 - [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...89f2116974)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist/pull/4)
 - [schmittnieto pushed AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/compare/3eb627b5c1...6198bb4c8f)
-- [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/5)
 - [schmittnieto starred the-shop/mitnc](https://github.com/the-shop/mitnc)
 - [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/032cb381a5...0000000000)
 - [schmittnieto pushed AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist/compare/b800a1d7de...3209b35daa)
