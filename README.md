@@ -53,10 +53,10 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/8169287ff2...0000000000)
 - [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/f89d170cd6...e7b739a827)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/28)
 - [schmittnieto created a branch](https://github.com/schmittnieto/schmittnieto.github.io/compare/0000000000...8169287ff2)
-- [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/39988d8ad9...0000000000)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/56)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/6)
 - [schmittnieto starred microsoft/Agensh](https://github.com/microsoft/Agensh)
