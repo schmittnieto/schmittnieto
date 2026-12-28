@@ -59,7 +59,7 @@
 - [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-local/compare/a3623f16a4...0000000000)
 - [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/9339c85efd...f22e76a26a)
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/56)
-- [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/0000000000...112f37133d)
+- [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-local/compare/0000000000...a3623f16a4)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/28)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/6)
 - [schmittnieto starred microsoft/Agensh](https://github.com/microsoft/Agensh)
