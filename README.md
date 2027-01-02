@@ -53,17 +53,17 @@
 # 🐦‍🔥 Latest GitHub activities
 
 <!-- LATESTACTIVITYGITHUB:START -->
+- [schmittnieto starred storytold/craft-anything](https://github.com/storytold/craft-anything)
+- [schmittnieto deleted](https://github.com/schmittnieto/schmittnieto.github.io/compare/4c20b1a756...0000000000)
+- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/7183c13728...085184c4b3)
 - [schmittnieto contributed to schmittnieto/schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/pull/29)
 - [schmittnieto starred debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-- [schmittnieto pushed schmittnieto.github.io](https://github.com/schmittnieto/schmittnieto.github.io/compare/e7b739a827...c6e0bb647c)
 - [schmittnieto pushed awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/compare/669c010d19...12e32910e0)
 - [schmittnieto contributed to schmittnieto/awesome-azure-virtual-desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop/pull/58)
-- [schmittnieto deleted](https://github.com/schmittnieto/awesome-azure-local/compare/a3623f16a4...0000000000)
 - [schmittnieto pushed awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/compare/9339c85efd...f22e76a26a)
 - [schmittnieto contributed to schmittnieto/awesome-azure-local](https://github.com/schmittnieto/awesome-azure-local/pull/56)
 - [schmittnieto created a branch](https://github.com/schmittnieto/awesome-azure-local/compare/0000000000...a3623f16a4)
 - [schmittnieto contributed to schmittnieto/AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/pull/6)
 - [schmittnieto starred microsoft/Agensh](https://github.com/microsoft/Agensh)
-- [schmittnieto pushed AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator/compare/3eb627b5c1...6198bb4c8f)
 <!-- LATESTACTIVITYGITHUB:END -->
 
